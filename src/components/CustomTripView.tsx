@@ -84,15 +84,15 @@ export function CustomTripView() {
 
             <div className="pt-5 border-t border-line space-y-4 text-sm">
               <div>
-                <p className="text-ink-muted">Islamabad Office</p>
-                <p className="text-ink font-medium">Blue Area, F-6/1, Islamabad, Pakistan</p>
+                <p className="text-ink-muted">Peshawar Office</p>
+                <p className="text-ink font-medium">Peshawar, Pakistan</p>
               </div>
               <div>
                 <p className="text-ink-muted">Support Hours</p>
-                <p className="text-ink">Mon – Sat, 9:00 AM – 8:00 PM PKT</p>
+                <p className="text-ink">Mon – Sat, 9:00 AM – 10:00 PM PKT</p>
               </div>
               <a
-                href="https://wa.me/923001234567"
+                href="https://wa.me/923358038669"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-medium text-ink bg-surface border border-line hover:bg-surface-muted rounded-md transition-colors min-h-[42px]"
